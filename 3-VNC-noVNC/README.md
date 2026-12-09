@@ -2,7 +2,7 @@
 
 **DGI-ESP / UCAD · L3 GLSI · Services Réseaux Avancés · Dr. GUEYE · 2026-2027**
 
-**Étudiant :** Serigne Fallou Niang Diouf (L3GLSIA)
+**Étudiant :** Serigne Falou Niang Diouf (L3GLSIA)
 **Binôme :** Fabrice Théophile Diedhiou
 
 **Objectif :** installer un serveur VNC sur une machine Linux, s'y connecter depuis une machine cliente, sécuriser la connexion avec un tunnel SSH, puis donner accès au même bureau depuis un simple navigateur web avec noVNC.

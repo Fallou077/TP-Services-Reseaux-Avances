@@ -2,7 +2,7 @@
 
 **DGI-ESP / UCAD · L3 GLSI · Services Réseaux Avancés · Dr. GUEYE · 2026-2027**
 
-**Étudiant :** Serigne Fallou Niang Diouf (L3GLSIA)
+**Étudiant :** Serigne Falou Niang Diouf (L3GLSIA)
 **Binôme :** Fabrice Théophile Diedhiou
 
 **Objectif :** configurer et utiliser RDP pour accéder à une machine à distance, depuis un client Windows puis depuis un client Linux, et activer le serveur RDP intégré à VirtualBox.

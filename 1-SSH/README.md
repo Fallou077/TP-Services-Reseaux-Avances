@@ -2,7 +2,7 @@
 
 **DGI-ESP / UCAD · L3 GLSI · Services Réseaux Avancés · Dr. GUEYE · 2026-2027**
 
-**Étudiant :** Serigne Fallou Niang Diouf (L3GLSIA)
+**Étudiant :** Serigne Falou Niang Diouf (L3GLSIA)
 **Binôme :** Fabrice Théophile Diedhiou
 
 **Objectif :** utiliser SSH pour sécuriser l'accès à une machine distante : connexion, authentification par clé et tunnel.

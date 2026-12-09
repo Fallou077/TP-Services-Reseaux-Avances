@@ -2,7 +2,7 @@
 
 **DGI-ESP / UCAD · L3 GLSI · Dr. GUEYE · 2026-2027**
 
-**Étudiant :** Serigne Fallou Niang Diouf (L3GLSIA)
+**Étudiant :** Serigne Falou Niang Diouf (L3GLSIA)
 **Binôme :** Fabrice Théophile Diedhiou
 
 Ce dépôt regroupe les comptes rendus des TP de Services Réseaux Avancés : trois TP d'accès à distance, puis un TP sur le DHCP. Chaque dossier contient le rapport (`README.md`) et ses captures d'écran.
