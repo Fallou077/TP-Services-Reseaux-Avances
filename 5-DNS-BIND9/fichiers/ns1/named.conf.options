@@ -1,0 +1,29 @@
+// ns1 : serveur primaire et cache récursif
+acl "lan" {
+    192.168.10.0/24;
+    127.0.0.1;
+};
+
+options {
+    directory "/var/cache/bind";
+
+    listen-on { 192.168.10.10; 127.0.0.1; };
+    listen-on-v6 { none; };
+
+    allow-query     { lan; };
+    recursion yes;
+    allow-recursion { lan; };
+
+    forwarders {
+        8.8.8.8;
+        1.1.1.1;
+    };
+
+    dnssec-validation auto;
+    version "Not disclosed";
+
+    // Transfert de zone : seul ns2, signé avec la clé TSIG, peut copier les zones
+    notify yes;
+    allow-transfer { key transfer-key; };
+    also-notify { 192.168.10.11; };
+};

@@ -1,0 +1,24 @@
+; Zone directe tp.lab (état de départ, serial 2026121501).
+; Les serials suivants et l'enregistrement "test" viennent des tests de propagation.
+$TTL    604800
+@       IN      SOA     ns1.tp.lab. admin.tp.lab. (
+                        2026121501      ; Serial
+                        604800          ; Refresh
+                        86400           ; Retry
+                        2419200         ; Expire
+                        604800 )        ; Negative Cache TTL
+;
+@       IN      NS      ns1.tp.lab.
+@       IN      NS      ns2.tp.lab.
+
+ns1     IN      A       192.168.10.10
+ns2     IN      A       192.168.10.11
+dhcp    IN      A       192.168.10.5
+srv-web IN      A       192.168.10.20
+client1 IN      A       192.168.10.100
+
+ssh     IN      CNAME   srv-web
+novnc   IN      CNAME   srv-web
+
+@       IN      MX  10  srv-web.tp.lab.
+@       IN      TXT     "v=spf1 mx -all"

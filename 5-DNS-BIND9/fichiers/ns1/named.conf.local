@@ -1,0 +1,16 @@
+include "/etc/bind/transfer-key.conf";
+
+zone "tp.lab" {
+    type master;
+    file "/etc/bind/zones/db.tp.lab";
+};
+
+zone "10.168.192.in-addr.arpa" {
+    type master;
+    file "/etc/bind/zones/db.192.168.10";
+};
+
+// ns1 signe ses messages vers ns2 avec la clé TSIG
+server 192.168.10.11 {
+    keys { transfer-key; };
+};

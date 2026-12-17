@@ -1,0 +1,16 @@
+; Zone inverse 10.168.192.in-addr.arpa
+$TTL    604800
+@       IN      SOA     ns1.tp.lab. admin.tp.lab. (
+                        2026121501      ; Serial
+                        604800          ; Refresh
+                        86400           ; Retry
+                        2419200         ; Expire
+                        604800 )        ; Negative Cache TTL
+;
+@       IN      NS      ns1.tp.lab.
+@       IN      NS      ns2.tp.lab.
+
+10      IN      PTR     ns1.tp.lab.
+11      IN      PTR     ns2.tp.lab.
+5       IN      PTR     dhcp.tp.lab.
+20      IN      PTR     srv-web.tp.lab.

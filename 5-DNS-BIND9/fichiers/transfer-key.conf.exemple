@@ -1,0 +1,8 @@
+// Modèle du fichier /etc/bind/transfer-key.conf (droits root:bind, 640).
+// Le vrai secret n'est pas publié. Il se génère avec :
+//   tsig-keygen -a hmac-sha256 transfer-key
+// Le même fichier doit exister sur ns1 et sur ns2.
+key "transfer-key" {
+    algorithm hmac-sha256;
+    secret "REMPLACER_PAR_LE_SECRET_GENERE";
+};
